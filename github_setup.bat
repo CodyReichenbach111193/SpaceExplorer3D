@@ -50,24 +50,24 @@ echo.
 echo Creating initial commit...
 git commit -m "Initial commit: SpaceExplorer3D Java game with LWJGL 3.x
 
-Features:
-- LWJGL 3.x integration (OpenGL, GLFW, OpenAL)
-- Space exploration and combat game framework
-- AI system with AIManager and AISystem
-- Physics engine with PhysicsEngine
-- Audio system with AudioEngine
-- Network multiplayer support
-- UI system with HUD and menu renderers
-- Save/load game management
-- Mod support system
-- Performance monitoring
-- Build scripts for Windows (compile, run, build, clean)
-
-Build instructions:
-- Use start.bat for quick compilation and running
-- Use compile.bat to compile only
-- Use run.bat to run with detailed output
-- See README.md for complete documentation"
+echo Features:
+echo - LWJGL 3.x integration (OpenGL, GLFW, OpenAL)
+echo - Space exploration and combat game framework
+echo - AI system with AIManager and AISystem
+echo - Physics engine with PhysicsEngine
+echo - Audio system with AudioEngine
+echo - Network multiplayer support
+echo - UI system with HUD and menu renderers
+echo - Save/load game management
+echo - Mod support system
+echo - Performance monitoring
+echo - Build scripts for Windows (compile, run, build, clean)
+echo
+echo Build instructions:
+echo - Use start.bat for quick compilation and running
+echo - Use compile.bat to compile only
+echo - Use run.bat to run with detailed output
+echo - See README.md for complete documentation"
 
 if !errorlevel! neq 0 (
     echo [ERROR] Failed to create initial commit
