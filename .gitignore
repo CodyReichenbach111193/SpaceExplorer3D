@@ -1,0 +1,128 @@
+# Java .gitignore for LWJGL SpaceExplorer3D Project
+
+# Compiled class files
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# Build directories
+/bin/
+/build/
+/target/
+/out/
+/classes/
+
+# IDE files
+/.project
+/.classpath
+/.settings/
+*.iml
+*.ipr
+*.iws
+.idea/
+*.swp
+*.swo
+*~
+
+# LWJGL Native Libraries (extracted)
+/natives/
+/native/
+
+# Log files
+*.log
+/logs/
+/log/
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Runtime files
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# LWJGL specific ignores
+# Native libraries directory (contains extracted DLLs, etc.)
+natives/
+
+# Game runtime files
+*.sav
+*.save
+savegames/
+
+# Game configurations (user-specific)
+/config/user/
+/settings/local/
+
+# Runtime memory dumps
+*.hprof
+
+# Crash dumps
+hs_err_pid*
+
+# Package files
+*.zip
+*.rar
+*.7z
+*.gz
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache directories
+.cache/
+temp/
+tmp/
+
+# Documentation build output
+docs/build/
+
+# Local development
+/local/
+/development/
